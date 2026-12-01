@@ -212,12 +212,12 @@ A key part of the abstraction layer is the standardization of values on SI units
 - **nox_index**: values are an **index** from 1-500 with 100 being normal
 - **CO2**: values are in **parts per million** (ppm)
 - **eCO2**: values are in **parts per million** (ppm)
-- **pm10_std**: values are in **parts per million** (ppm)
-- **pm25_std**: values are in **parts per million** (ppm)
-- **pm100_std**: values are in **parts per million** (ppm)
-- **pm10_env**: values are in **parts per million** (ppm)
-- **pm25_env**: values are in **parts per million** (ppm)
-- **pm100_env**: values are in **parts per million** (ppm)
+- **pm10_std**: values are in **micrograms per cubic meter** (ug/m3)
+- **pm25_std**: values are in **micrograms per cubic meter** (ug/m3)
+- **pm100_std**: values are in **micrograms per cubic meter** (ug/m3)
+- **pm10_env**: values are in **micrograms per cubic meter** (ug/m3)
+- **pm25_env**: values are in **micrograms per cubic meter** (ug/m3)
+- **pm100_env**: values are in **micrograms per cubic meter** (ug/m3)
 - **gas_resistance**: values are in **ohms**
 - **unitless_percent**: values are in **%**
 - **altitude**: values are in **meters** (m)

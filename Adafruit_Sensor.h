@@ -91,7 +91,7 @@ typedef struct {
       float x; ///< X component of vector
       float y; ///< Y component of vector
       float z; ///< Z component of vector
-    };         ///< Struct for holding XYZ component
+    }; ///< Struct for holding XYZ component
     /* Orientation sensors */
     struct {
       float roll; /**< Rotation around the longitudinal axis (the plane body, 'X
@@ -103,10 +103,10 @@ typedef struct {
       float heading; /**< Angle between the longitudinal axis (the plane body)
                         and magnetic north, measured clockwise when viewing from
                         the top of the device. 0-359 degrees */
-    };               ///< Struct for holding roll/pitch/heading
-  };                 ///< Union that can hold 3D vector array, XYZ components or
-                     ///< roll/pitch/heading
-  int8_t status;     ///< Status byte
+    }; ///< Struct for holding roll/pitch/heading
+  }; ///< Union that can hold 3D vector array, XYZ components or
+     ///< roll/pitch/heading
+  int8_t status;       ///< Status byte
   uint8_t reserved[3]; ///< Reserved
 } sensors_vec_t;
 
@@ -116,11 +116,11 @@ typedef struct {
     float c[3]; ///< Raw 3-element data
     /* RGB color space */
     struct {
-      float r;   /**< Red component */
-      float g;   /**< Green component */
-      float b;   /**< Blue component */
-    };           ///< RGB data in floating point notation
-  };             ///< Union of various ways to describe RGB colorspace
+      float r; /**< Red component */
+      float g; /**< Green component */
+      float b; /**< Blue component */
+    }; ///< RGB data in floating point notation
+  }; ///< Union of various ways to describe RGB colorspace
   uint32_t rgba; /**< 24-bit RGBA value */
 } sensors_color_t;
 
@@ -156,25 +156,25 @@ typedef struct {
     float CO2;       /**< Measured CO2 in parts per million (ppm) */
     float eCO2;      /**< equivalent/estimated CO2 in parts per million (ppm
                         estimated from some other measurement) */
-    float pm10_std;  /**< Standard Particulate Matter <=1.0 in parts per million
-                        (ppm) */
-    float pm25_std;  /**< Standard Particulate Matter <=2.5 in parts per million
-                        (ppm) */
-    float pm100_std; /**< Standard Particulate Matter <=10.0 in parts per
-                        million (ppm) */
-    float pm10_env;  /**< Environmental Particulate Matter <=1.0 in parts per
-                        million (ppm) */
-    float pm25_env;  /**< Environmental Particulate Matter <=2.5 in parts per
-                        million (ppm) */
-    float pm100_env; /**< Environmental Particulate Matter <=10.0 in parts per
-                        million (ppm) */
+    float pm10_std;  /**< Standard Particulate Matter <=1.0 in micrograms per
+                        cubic meter (ug/m3) */
+    float pm25_std;  /**< Standard Particulate Matter <=2.5 in micrograms per
+                        cubic meter (ug/m3) */
+    float pm100_std; /**< Standard Particulate Matter <=10.0 in micrograms per
+                        cubic meter (ug/m3) */
+    float pm10_env;  /**< Environmental Particulate Matter <=1.0 in micrograms
+                        per cubic meter (ug/m3) */
+    float pm25_env;  /**< Environmental Particulate Matter <=2.5 in micrograms
+                        per cubic meter (ug/m3) */
+    float pm100_env; /**< Environmental Particulate Matter <=10.0 in micrograms
+                        per cubic meter (ug/m3) */
     float gas_resistance;   /**< Proportional to the amount of VOC particles in
                                the air (Ohms) */
     float unitless_percent; /**<Percentage, unit-less (%) */
     sensors_color_t color;  /**< color in RGB component values */
     float altitude; /**< Distance between a reference datum and a point or
                        object, in meters. */
-  };                ///< Union for the wide ranges of data we can carry
+  }; ///< Union for the wide ranges of data we can carry
 } sensors_event_t;
 
 /* Sensor details (40 bytes) */

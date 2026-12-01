@@ -77,22 +77,22 @@ void Adafruit_Sensor::printSensorDetails(void) {
     Serial.print(F("Equivalent/estimated CO2 (ppm)"));
     break;
   case SENSOR_TYPE_PM10_STD:
-    Serial.print(F("Standard Particulate Matter 1.0 (ppm)"));
+    Serial.print(F("Standard Particulate Matter 1.0 (ug/m3)"));
     break;
   case SENSOR_TYPE_PM25_STD:
-    Serial.print(F("Standard Particulate Matter 2.5 (ppm)"));
+    Serial.print(F("Standard Particulate Matter 2.5 (ug/m3)"));
     break;
   case SENSOR_TYPE_PM100_STD:
-    Serial.print(F("Standard Particulate Matter 10.0 (ppm)"));
+    Serial.print(F("Standard Particulate Matter 10.0 (ug/m3)"));
     break;
   case SENSOR_TYPE_PM10_ENV:
-    Serial.print(F("Environmental Particulate Matter 1.0 (ppm)"));
+    Serial.print(F("Environmental Particulate Matter 1.0 (ug/m3)"));
     break;
   case SENSOR_TYPE_PM25_ENV:
-    Serial.print(F("Environmental Particulate Matter 2.5 (ppm)"));
+    Serial.print(F("Environmental Particulate Matter 2.5 (ug/m3)"));
     break;
   case SENSOR_TYPE_PM100_ENV:
-    Serial.print(F("Environmental Particulate Matter 10.0 (ppm)"));
+    Serial.print(F("Environmental Particulate Matter 10.0 (ug/m3)"));
     break;
   case SENSOR_TYPE_GAS_RESISTANCE:
     Serial.print(F("Gas Resistance (ohms)"));
