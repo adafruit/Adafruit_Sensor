@@ -156,18 +156,18 @@ typedef struct {
     float CO2;       /**< Measured CO2 in parts per million (ppm) */
     float eCO2;      /**< equivalent/estimated CO2 in parts per million (ppm
                         estimated from some other measurement) */
-    float pm10_std;  /**< Standard Particulate Matter <=1.0 in parts per million
-                        (ppm) */
-    float pm25_std;  /**< Standard Particulate Matter <=2.5 in parts per million
-                        (ppm) */
-    float pm100_std; /**< Standard Particulate Matter <=10.0 in parts per
-                        million (ppm) */
-    float pm10_env;  /**< Environmental Particulate Matter <=1.0 in parts per
-                        million (ppm) */
-    float pm25_env;  /**< Environmental Particulate Matter <=2.5 in parts per
-                        million (ppm) */
-    float pm100_env; /**< Environmental Particulate Matter <=10.0 in parts per
-                        million (ppm) */
+    float pm10_std;  /**< Standard Particulate Matter <=1.0 in micrograms per
+                        cubic meter (ug/m3) */
+    float pm25_std;  /**< Standard Particulate Matter <=2.5 in micrograms per
+                        cubic meter (ug/m3) */
+    float pm100_std; /**< Standard Particulate Matter <=10.0 in micrograms per
+                        cubic meter (ug/m3) */
+    float pm10_env;  /**< Environmental Particulate Matter <=1.0 in micrograms
+                        per cubic meter (ug/m3) */
+    float pm25_env;  /**< Environmental Particulate Matter <=2.5 in micrograms
+                        per cubic meter (ug/m3) */
+    float pm100_env; /**< Environmental Particulate Matter <=10.0 in micrograms
+                        per cubic meter (ug/m3) */
     float gas_resistance;   /**< Proportional to the amount of VOC particles in
                                the air (Ohms) */
     float unitless_percent; /**<Percentage, unit-less (%) */
