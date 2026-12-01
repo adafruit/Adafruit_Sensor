@@ -103,8 +103,8 @@ void Adafruit_Sensor::printSensorDetails(void) {
   case SENSOR_TYPE_ALTITUDE:
     Serial.print(F("Altitude (m)"));
     break;
-  case SENSOR_TYPE_HCHO:
-    Serial.print(F("Formaldehyde (ppb)"));
+  case SENSOR_TYPE_GAS_CONCENTRATION_PPB:
+    Serial.print(F("Gas Concentration (ppb)"));
     break;
   }
 

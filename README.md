@@ -89,6 +89,7 @@ typedef enum
   SENSOR_TYPE_GAS_RESISTANCE        = (29),
   SENSOR_TYPE_UNITLESS_PERCENT      = (30),
   SENSOR_TYPE_ALTITUDE              = (31),
+  SENSOR_TYPE_GAS_CONCENTRATION_PPB = (32),
 } sensors_type_t;
 ```
 
@@ -165,6 +166,7 @@ typedef struct
         float           gas_resistance,
         float           unitless_percent,
         float           altitude,
+        float           gas_concentration_ppb,
         sensors_color_t color;
     };
 } sensors_event_t;
@@ -221,6 +223,7 @@ A key part of the abstraction layer is the standardization of values on SI units
 - **gas_resistance**: values are in **ohms**
 - **unitless_percent**: values are in **%**
 - **altitude**: values are in **meters** (m)
+- **gas_concentration_ppb**: values are in **parts per billion** (ppb); the gas measured (e.g. formaldehyde/HCHO) depends on the sensor
 
 ## The Unified Driver Abstraction Layer in Practice ##
 

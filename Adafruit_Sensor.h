@@ -81,7 +81,7 @@ typedef enum {
   SENSOR_TYPE_GAS_RESISTANCE = (29),
   SENSOR_TYPE_UNITLESS_PERCENT = (30),
   SENSOR_TYPE_ALTITUDE = (31),
-  SENSOR_TYPE_HCHO = (32)
+  SENSOR_TYPE_GAS_CONCENTRATION_PPB = (32)
 } sensors_type_t;
 
 /** struct sensors_vec_s is used to return a vector in a common format. */
@@ -175,7 +175,8 @@ typedef struct {
     sensors_color_t color;  /**< color in RGB component values */
     float altitude; /**< Distance between a reference datum and a point or
                        object, in meters. */
-    float hcho;     /**< Formaldehyde (HCHO) in parts per billion (ppb) */
+    float gas_concentration_ppb; /**< Gas concentration in parts per billion
+                                    (ppb), gas species set by the driver */
   }; ///< Union for the wide ranges of data we can carry
 } sensors_event_t;
 
