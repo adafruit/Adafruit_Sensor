@@ -72,6 +72,7 @@ typedef enum
   SENSOR_TYPE_ROTATION_VECTOR       = (11),
   SENSOR_TYPE_RELATIVE_HUMIDITY     = (12),
   SENSOR_TYPE_AMBIENT_TEMPERATURE   = (13),
+  SENSOR_TYPE_OBJECT_TEMPERATURE    = (14),
   SENSOR_TYPE_VOLTAGE               = (15),
   SENSOR_TYPE_CURRENT               = (16),
   SENSOR_TYPE_COLOR                 = (17),
@@ -154,17 +155,17 @@ typedef struct
         float           tvoc;
         float           voc_index;
         float           nox_index;
-        float           CO2,
-        float           eCO2,
-        float           pm10_std,
-        float           pm25_std,
-        float           pm100_std,
-        float           pm10_env,
-        float           pm25_env,
-        float           pm100_env,
-        float           gas_resistance,
-        float           unitless_percent,
-        float           altitude,
+        float           CO2;
+        float           eCO2;
+        float           pm10_std;
+        float           pm25_std;
+        float           pm100_std;
+        float           pm10_env;
+        float           pm25_env;
+        float           pm100_env;
+        float           gas_resistance;
+        float           unitless_percent;
+        float           altitude;
         sensors_color_t color;
     };
 } sensors_event_t;
