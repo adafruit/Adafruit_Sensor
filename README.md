@@ -209,7 +209,7 @@ A key part of the abstraction layer is the standardization of values on SI units
 - **color**: values are in 0..1.0 RGB channel luminosity and 32-bit RGBA format
 - **tvoc**: values are in **parts per billion** (ppb)
 - **voc_index**: values are an **index** from 1-500 with 100 being normal
-- **nox_index**: values are an **index** from 1-500 with 100 being normal
+- **nox_index**: values are an **index** from 1-500 with 1 being normal
 - **CO2**: values are in **parts per million** (ppm)
 - **eCO2**: values are in **parts per million** (ppm)
 - **pm10_std**: values are in **micrograms per cubic meter** (ug/m3)
